@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gemini Voice Interface</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Gemini Voice Assistant</h1>
+            <p>Talk to Rev - Your AI Assistant</p>
+        </header>
+        
+        <main>
+            <div class="voice-interface">
+                <div class="status-indicator" id="statusIndicator">
+                    <div class="status-dot"></div>
+                    <span id="statusText">Not Connected</span>
+                </div>
+                
+                <div class="conversation-area" id="conversationArea">
+                    <div class="message system-message">
+                        <p>Click the microphone to start talking with the AI assistant.</p>
+                    </div>
+                </div>
+                
+                <div class="controls">
+                    <button id="startButton" class="mic-button" title="Start Conversation">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 2C13.1 2 14 2.9 14 4V12C14 13.1 13.1 14 12 14C10.9 14 10 13.1 10 12V4C10 2.9 10.9 2 12 2M19 12V14C19 17.3 16.3 20 13 20V22H11V20C7.7 20 5 17.3 5 14V12H7V14C7 16.2 8.8 18 11 18H13C15.2 18 17 16.2 17 14V12H19Z"/>
+                        </svg>
+                    </button>
+                    
+                    <button id="stopButton" class="stop-button" title="Stop Conversation" style="display: none;">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M6,18L18,6M6,6L18,18"/>
+                        </svg>
+                    </button>
+                </div>
+                
+                <div class="audio-visualizer" id="audioVisualizer">
+                    <div class="bar"></div>
+                    <div class="bar"></div>
+                    <div class="bar"></div>
+                    <div class="bar"></div>
+                    <div class="bar"></div>
+                </div>
+            </div>
+        </main>
+        
+        <footer>
+            <p>Powered by Gemini Live API</p>
+        </footer>
+    </div>
+    
+    <script src="app.js"></script>
+</body>
+</html>
